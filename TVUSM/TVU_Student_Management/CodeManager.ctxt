@@ -1,0 +1,20 @@
+#BlueJ class context
+#Sun Dec 06 22:22:51 ICT 2026
+comment0.target=CodeManager
+comment0.text=\r\n Write a description of class CodeManager here.\r\n\r\n @author (your name)\r\n @version (a version number or a date)\r\n
+comment1.target=CodeManager()
+comment10.target=void displayMajors()
+comment2.params=value
+comment2.target=java.lang.String normalize(java.lang.String)
+comment3.target=void initializeEducationCodes()
+comment4.target=void initializeStudyFormCodes()
+comment5.target=void initializeMajorCodes()
+comment6.params=education
+comment6.target=java.lang.String getEducationCode(java.lang.String)
+comment7.params=studyForm
+comment7.target=java.lang.String getStudyFormCode(java.lang.String)
+comment8.params=major
+comment8.target=java.lang.String getMajorCode(java.lang.String)
+comment9.params=major code
+comment9.target=boolean addMajor(java.lang.String, java.lang.String)
+numComments=11
