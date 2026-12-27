@@ -1,0 +1,25 @@
+#BlueJ class context
+#Sun Dec 27 22:38:01 ICT 2026
+comment0.target=TuitionManager
+comment0.text=\r\n Class TuitionManager - Quan ly cac giao dich dong hoc phi\r\n
+comment1.params=studentManager
+comment1.target=TuitionManager(StudentManager)
+comment10.target=void displayAllTransactions()
+comment11.params=studentID
+comment11.target=void displayTransactionsByStudent(java.lang.String)
+comment12.target=long getTotalCollectedTuition()
+comment2.target=java.lang.String generateTransactionID()
+comment3.params=studentID
+comment3.target=long getTotalPaid(java.lang.String)
+comment4.params=studentID
+comment4.target=long getRemainingTuition(java.lang.String)
+comment5.params=studentID
+comment5.target=boolean isFullyPaid(java.lang.String)
+comment6.params=studentID amount paymentDate paymentMethod note
+comment6.target=boolean addPayment(java.lang.String, long, java.lang.String, java.lang.String, java.lang.String)
+comment7.params=studentID
+comment7.target=java.util.ArrayList getTransactionsByStudent(java.lang.String)
+comment8.target=java.util.ArrayList getAllTransactions()
+comment9.params=studentID
+comment9.target=void displayStudentTuitionStatus(java.lang.String)
+numComments=13

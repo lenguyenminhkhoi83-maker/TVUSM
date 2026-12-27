@@ -1,0 +1,13 @@
+#BlueJ class context
+#Sun Dec 27 22:37:56 ICT 2026
+comment0.target=Statistics
+comment0.text=\r\n Class Statistics - Bao cao thong ke sinh vien va hoc phi\r\n
+comment1.params=studentManager tuitionManager
+comment1.target=Statistics(StudentManager, TuitionManager)
+comment2.target=java.util.ArrayList getStudents()
+comment3.target=void displayStudentOverview()
+comment4.target=void displayAcademicRankStatistics()
+comment5.target=void displayMajorStatistics()
+comment6.target=void displayTuitionStatistics()
+comment7.target=void displayFullReport()
+numComments=8

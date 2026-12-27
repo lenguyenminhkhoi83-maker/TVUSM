@@ -1,0 +1,14 @@
+#BlueJ class context
+#Sun Dec 27 22:37:51 ICT 2026
+comment0.target=TuitionTransaction
+comment0.text=\r\n Class TuitionTransaction - Luu thong tin mot giao dich dong hoc phi\r\n
+comment1.params=transactionID studentID amount paymentDate paymentMethod note
+comment1.target=TuitionTransaction(java.lang.String, java.lang.String, long, java.lang.String, java.lang.String, java.lang.String)
+comment2.target=java.lang.String getTransactionID()
+comment3.target=java.lang.String getStudentID()
+comment4.target=long getAmount()
+comment5.target=java.lang.String getPaymentDate()
+comment6.target=java.lang.String getPaymentMethod()
+comment7.target=java.lang.String getNote()
+comment8.target=void displayInfo()
+numComments=9
